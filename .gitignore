@@ -1,0 +1,47 @@
+# Segredos e configuração local
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+
+# Estado local do bridge e dos agentes
+data/
+state/
+sessions/
+*.sqlite
+*.sqlite3
+*.db
+*.db-shm
+*.db-wal
+*.jsonl
+
+# Logs e resultados temporários
+logs/
+*.log
+tmp/
+temp/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node.js
+node_modules/
+dist/
+coverage/
+
+# Editores e sistema operacional
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+
